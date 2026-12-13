@@ -1,0 +1,172 @@
+INFO:    Downloading oras image
+[INFO] Copying local file /home/runner/.cache/dandi-validations/images/dandi-validation_d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1.sif to /home/runner/work/000143/000143/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/code/envs/dandi-validation/image 
+add(ok): code/envs/dandi-validation/image (file)
+add(ok): .datalad/config (file)
+save(ok): . (dataset)
+action summary:
+  add (ok: 2)
+  save (ok: 1)
+add(ok): code/envs/dandi-validation/image (file)
+add(ok): .datalad/config (file)
+save(ok): . (dataset)
+containers_add(ok): /home/runner/work/000143/000143/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/code/envs/dandi-validation/image (file)
+action summary:
+  add (ok: 2)
+  containers_add (ok: 1)
+  save (ok: 1)
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+INFO:    Cleaning up image...
+2026-12-13T03:57:24+0000 [INFO    ] con-duct: python-dotenv not installed, skipping .env file loading
+2026-12-13T03:57:24+0000 [INFO    ] con-duct: duct 0.23.0 is executing "datalad containers-run --container-name dandi-validation --explicit --message pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0: dandi validate (streaming) of Dandiset 000143 (draft) --input ./code/run.sh --input ./code/run_steps.py --input ./code/pipeline-dandi+validate_desc-default_parameters.json --input ./sourcedata/assets.jsonld --output ./sourcedata/000143 --output ./derivatives bash './code/run.sh' '.' '000143' './code/pipeline-dandi+validate_desc-default_parameters.json' 'https://dandiarchive.s3.amazonaws.com/dandisets/000143/draft/dandiset.yaml?versionId=4NBxK6wfm9zAeubUmXhO0xWJ1rpnjXmJ'"...
+2026-12-13T03:57:24+0000 [INFO    ] con-duct: Log files will be written to ./logs/duct_
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+=== dandi-validation image ===
+{
+  "validator_versions": {
+    "dandi": "0.82.0+28.gbec91fa4",
+    "dandischema": "0.14.0",
+    "nwbinspector": "0.7.2",
+    "pynwb": "4.2.0",
+    "hdmf": "6.2.0",
+    "bids-validator-deno": "3.1.1"
+  },
+  "tool_versions": {
+    "datalad": "1.8.0",
+    "datalad-container": "1.2.6",
+    "datalad-fuse": "0.7.0+14.ge480cd8",
+    "remfile": "0.1.15",
+    "con-duct": "0.23.0",
+    "bidsschematools": "1.2.7"
+  },
+  "git": "git version 2.56.0",
+  "git_annex": "10.20260717-g0c917920c80ab1e8cc3d8f5886537708949e1659"
+}
+=== Minting the DataLad dataset of Dandiset 000143 from its S3 manifest ===
+fromkey(ok): /home/runner/work/000143/000143/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000143/sub-01/ses-20210204/microscopy/sub-01_ses-20210204_sample-1829_conf.png (file) [registered URL]
+fromkey(ok): /home/runner/work/000143/000143/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000143/sub-01/ses-20210204/microscopy/sub-01_ses-20210204_sample-1821_conf.json (file) [registered URL]
+fromkey(ok): /home/runner/work/000143/000143/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000143/sub-01/ses-20210204/microscopy/sub-01_ses-20210204_sample-1853_conf.png (file) [registered URL]
+fromkey(ok): /home/runner/work/000143/000143/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000143/samples.tsv (file) [registered URL]
+fromkey(ok): /home/runner/work/000143/000143/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000143/sub-01/ses-20210204/microscopy/sub-01_ses-20210204_sample-1861_conf.json (file) [registered URL]
+fromkey(ok): /home/runner/work/000143/000143/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000143/sub-01/ses-20210204/microscopy/sub-01_ses-20210204_sample-1838_conf.json (file) [registered URL]
+fromkey(ok): /home/runner/work/000143/000143/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000143/sub-01/ses-20201209/microscopy/sub-01_ses-20201209_sample-1611_conf.png (file) [registered URL]
+fromkey(ok): /home/runner/work/000143/000143/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000143/sub-01/ses-20201209/microscopy/sub-01_ses-20201209_sample-1624_conf.json (file) [registered URL]
+fromkey(ok): /home/runner/work/000143/000143/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000143/sub-01/ses-20201209/microscopy/sub-01_ses-20201209_sample-1631_conf.json (file) [registered URL]
+fromkey(ok): /home/runner/work/000143/000143/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000143/sub-01/ses-20201209/microscopy/sub-01_ses-20201209_sample-1631_conf.png (file) [registered URL]
+fromkey(ok): /home/runner/work/000143/000143/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000143/sub-02/ses-20210723/sub-02_ses-20210723_sample-2878_conf.png (file) [registered URL]
+fromkey(ok): /home/runner/work/000143/000143/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000143/sub-01/ses-20201209/microscopy/sub-01_ses-20201210_sample-1648_conf.png (file) [registered URL]
+fromkey(ok): /home/runner/work/000143/000143/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000143/sub-01/ses-20201209/microscopy/sub-01_ses-20201209_sample-1624_conf.png (file) [registered URL]
+fromkey(ok): /home/runner/work/000143/000143/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000143/sub-02/ses-20210723/sub-02_ses-20210723_sample-2897_conf.png (file) [registered URL]
+fromkey(ok): /home/runner/work/000143/000143/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000143/sub-02/ses-20210723/sub-02_ses-20210723_sample-2896_conf.png (file) [registered URL]
+fromkey(ok): /home/runner/work/000143/000143/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000143/sub-02/ses-20210723/sub-02_ses-20210723_sample-2894_conf.json (file) [registered URL]
+fromkey(ok): /home/runner/work/000143/000143/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000143/sub-02/ses-20210723/sub-02_ses-20210723_sample-2900_conf.png (file) [registered URL]
+fromkey(ok): /home/runner/work/000143/000143/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000143/sub-02/ses-20210723/sub-02_ses-20210723_sample-2888_conf.json (file) [registered URL]
+fromkey(ok): /home/runner/work/000143/000143/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000143/sub-02/ses-20210723/sub-02_ses-20210723_sample-2895_conf.json (file) [registered URL]
+fromkey(ok): /home/runner/work/000143/000143/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000143/sub-02/ses-20210723/sub-02_ses-20210723_sample-2897_conf.json (file) [registered URL]
+fromkey(ok): /home/runner/work/000143/000143/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000143/sub-02/ses-20210813/sub-02_ses-20210813_sample-2946_conf.json (file) [registered URL]
+fromkey(ok): /home/runner/work/000143/000143/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000143/sub-02/ses-20210813/sub-02_ses-20210813_sample-2947_conf.png (file) [registered URL]
+fromkey(ok): /home/runner/work/000143/000143/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000143/sub-02/ses-20210827/sub-02_ses-20210827_sample-3013_conf.png (file) [registered URL]
+fromkey(ok): /home/runner/work/000143/000143/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000143/sub-01/ses-20210204/microscopy/sub-01_ses-20210204_sample-1841_conf.png (file) [registered URL]
+fromkey(ok): /home/runner/work/000143/000143/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000143/sub-01/ses-20210204/microscopy/sub-01_ses-20210204_sample-1862_conf.png (file) [registered URL]
+fromkey(ok): /home/runner/work/000143/000143/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000143/sub-01/ses-20210204/microscopy/sub-01_ses-20210204_sample-1861_conf.png (file) [registered URL]
+fromkey(ok): /home/runner/work/000143/000143/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000143/participants.tsv (file) [registered URL]
+fromkey(ok): /home/runner/work/000143/000143/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000143/sub-01/ses-20210204/microscopy/sub-01_ses-20210204_sample-1838_conf.png (file) [registered URL]
+fromkey(ok): /home/runner/work/000143/000143/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000143/sub-01/ses-20210204/microscopy/sub-01_ses-20210204_sample-1821_conf.png (file) [registered URL]
+fromkey(ok): /home/runner/work/000143/000143/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000143/sub-01/ses-20210204/microscopy/sub-01_ses-20210204_sample-1841_conf.json (file) [registered URL]
+fromkey(ok): /home/runner/work/000143/000143/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000143/sub-01/ses-20210204/microscopy/sub-01_ses-20210204_sample-1853_conf.json (file) [registered URL]
+fromkey(ok): /home/runner/work/000143/000143/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000143/sub-01/ses-20210204/microscopy/sub-01_ses-20210204_sample-1829_conf.json (file) [registered URL]
+fromkey(ok): /home/runner/work/000143/000143/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000143/sub-01/ses-20210204/microscopy/sub-01_ses-20210204_sample-1862_conf.json (file) [registered URL]
+fromkey(ok): /home/runner/work/000143/000143/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000143/sub-01/ses-20201209/microscopy/sub-01_ses-20201209_sample-1611_conf.json (file) [registered URL]
+fromkey(ok): /home/runner/work/000143/000143/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000143/sub-01/ses-20201209/microscopy/sub-01_ses-20201210_sample-1648_conf.json (file) [registered URL]
+fromkey(ok): /home/runner/work/000143/000143/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000143/sub-02/ses-20210723/sub-02_ses-20210723_sample-2888_conf.png (file) [registered URL]
+fromkey(ok): /home/runner/work/000143/000143/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000143/sub-02/ses-20210723/sub-02_ses-20210723_sample-2878_conf.json (file) [registered URL]
+fromkey(ok): /home/runner/work/000143/000143/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000143/sub-02/ses-20210723/sub-02_ses-20210723_sample-2895_conf.png (file) [registered URL]
+fromkey(ok): /home/runner/work/000143/000143/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000143/sub-02/ses-20210723/sub-02_ses-20210723_sample-2894_conf.png (file) [registered URL]
+fromkey(ok): /home/runner/work/000143/000143/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000143/sub-02/ses-20210723/sub-02_ses-20210723_sample-2901_conf.png (file) [registered URL]
+fromkey(ok): /home/runner/work/000143/000143/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000143/sub-02/ses-20210723/sub-02_ses-20210723_sample-2901_conf.json (file) [registered URL]
+fromkey(ok): /home/runner/work/000143/000143/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000143/sub-02/ses-20210813/sub-02_ses-20210813_sample-2945_conf.json (file) [registered URL]
+fromkey(ok): /home/runner/work/000143/000143/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000143/sub-02/ses-20210723/sub-02_ses-20210723_sample-2900_conf.json (file) [registered URL]
+fromkey(ok): /home/runner/work/000143/000143/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000143/sub-02/ses-20210723/sub-02_ses-20210723_sample-2896_conf.json (file) [registered URL]
+fromkey(ok): /home/runner/work/000143/000143/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000143/sub-02/ses-20210813/sub-02_ses-20210813_sample-2946_conf.png (file) [registered URL]
+fromkey(ok): /home/runner/work/000143/000143/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000143/sub-02/ses-20210813/sub-02_ses-20210813_sample-2945_conf.png (file) [registered URL]
+fromkey(ok): /home/runner/work/000143/000143/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000143/sub-02/ses-20210813/sub-02_ses-20210813_sample-2952_conf.png (file) [registered URL]
+fromkey(ok): /home/runner/work/000143/000143/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000143/sub-02/ses-20210813/sub-02_ses-20210813_sample-2952_conf.json (file) [registered URL]
+fromkey(ok): /home/runner/work/000143/000143/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000143/sub-02/ses-20210813/sub-02_ses-20210813_sample-2947_conf.json (file) [registered URL]
+fromkey(ok): /home/runner/work/000143/000143/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000143/sub-02/ses-20210827/sub-02_ses-20210827_sample-3013_conf.json (file) [registered URL]
+action summary:
+  fromkey (ok: 50)
+Registered 50 of 50 files with their S3 URLs (none downloaded).
+=== Validating Dandiset 000143 (--missing-file-content=stream, -J 8) ===
+2026-12-13 03:57:30,850 [    INFO] Validating 24 files
+2026-12-13 03:57:31,032 [    INFO] [1/24] sub-02/ses-20210827/sub-02_ses-20210827_sample-3013_conf.png: OK
+2026-12-13 03:57:31,078 [    INFO] [2/24] sub-02/ses-20210723/sub-02_ses-20210723_sample-2888_conf.png: OK
+2026-12-13 03:57:31,124 [    INFO] [3/24] sub-02/ses-20210723/sub-02_ses-20210723_sample-2896_conf.png: OK
+2026-12-13 03:57:31,170 [    INFO] [4/24] sub-02/ses-20210723/sub-02_ses-20210723_sample-2894_conf.png: OK
+2026-12-13 03:57:31,216 [    INFO] [5/24] sub-02/ses-20210723/sub-02_ses-20210723_sample-2878_conf.png: OK
+2026-12-13 03:57:31,262 [    INFO] [6/24] sub-02/ses-20210723/sub-02_ses-20210723_sample-2900_conf.png: OK
+2026-12-13 03:57:31,306 [    INFO] [7/24] sub-02/ses-20210723/sub-02_ses-20210723_sample-2895_conf.png: OK
+2026-12-13 03:57:31,351 [    INFO] [8/24] sub-02/ses-20210723/sub-02_ses-20210723_sample-2897_conf.png: OK
+2026-12-13 03:57:31,396 [    INFO] [9/24] sub-02/ses-20210723/sub-02_ses-20210723_sample-2901_conf.png: OK
+2026-12-13 03:57:31,444 [    INFO] [10/24] sub-02/ses-20210813/sub-02_ses-20210813_sample-2946_conf.png: OK
+2026-12-13 03:57:31,490 [    INFO] [11/24] sub-02/ses-20210813/sub-02_ses-20210813_sample-2947_conf.png: OK
+2026-12-13 03:57:31,534 [    INFO] [12/24] sub-02/ses-20210813/sub-02_ses-20210813_sample-2945_conf.png: OK
+2026-12-13 03:57:31,581 [    INFO] [13/24] sub-02/ses-20210813/sub-02_ses-20210813_sample-2952_conf.png: OK
+2026-12-13 03:57:31,629 [    INFO] [14/24] sub-01/ses-20210204/microscopy/sub-01_ses-20210204_sample-1862_conf.png: OK
+2026-12-13 03:57:31,674 [    INFO] [15/24] sub-01/ses-20210204/microscopy/sub-01_ses-20210204_sample-1838_conf.png: OK
+2026-12-13 03:57:31,720 [    INFO] [16/24] sub-01/ses-20210204/microscopy/sub-01_ses-20210204_sample-1841_conf.png: OK
+2026-12-13 03:57:31,765 [    INFO] [17/24] sub-01/ses-20210204/microscopy/sub-01_ses-20210204_sample-1861_conf.png: OK
+2026-12-13 03:57:31,812 [    INFO] [18/24] sub-01/ses-20210204/microscopy/sub-01_ses-20210204_sample-1829_conf.png: OK
+2026-12-13 03:57:31,856 [    INFO] [19/24] sub-01/ses-20210204/microscopy/sub-01_ses-20210204_sample-1853_conf.png: OK
+2026-12-13 03:57:31,900 [    INFO] [20/24] sub-01/ses-20210204/microscopy/sub-01_ses-20210204_sample-1821_conf.png: OK
+2026-12-13 03:57:31,947 [    INFO] [21/24] sub-01/ses-20201209/microscopy/sub-01_ses-20201209_sample-1611_conf.png: OK
+2026-12-13 03:57:31,993 [    INFO] [22/24] sub-01/ses-20201209/microscopy/sub-01_ses-20201209_sample-1624_conf.png: OK
+2026-12-13 03:57:32,038 [    INFO] [23/24] sub-01/ses-20201209/microscopy/sub-01_ses-20201209_sample-1631_conf.png: OK
+2026-12-13 03:57:32,086 [    INFO] [24/24] sub-01/ses-20201209/microscopy/sub-01_ses-20201210_sample-1648_conf.png: OK
+2026-12-13 03:57:32,087 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 24
+By severity:
+  INFO: 24
+By validator:
+  dandi: 24
+By standard:
+  DANDI-LAYOUT: 24
+2026-12-13 03:57:32,087 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-03.57.29Z-3892.log
+dandi validate exited with 0
+=== Summarizing results ===
+2026-12-13 03:57:32,673 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-03.57.32Z-5123.log
+=== Writing results ===
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
+run(ok): /home/runner/work/000143/000143/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0 (dataset) [apptainer exec --cleanenv code/envs/dand...]
+add(ok): derivatives/validation.jsonl (file)
+add(ok): derivatives/validation_summary.txt (file)
+add(ok): sourcedata/000143/dandiset.yaml (file)
+save(ok): . (dataset)
+action summary:
+  add (ok: 3)
+  get (notneeded: 5)
+  run (ok: 1)
+  save (ok: 1)
+2026-12-13T03:57:34+0000 [INFO    ] con-duct: Summary:
+Exit Code: 0
+Command: datalad containers-run --container-name dandi-validation --explicit --message pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0: dandi validate (streaming) of Dandiset 000143 (draft) --input ./code/run.sh --input ./code/run_steps.py --input ./code/pipeline-dandi+validate_desc-default_parameters.json --input ./sourcedata/assets.jsonld --output ./sourcedata/000143 --output ./derivatives bash './code/run.sh' '.' '000143' './code/pipeline-dandi+validate_desc-default_parameters.json' 'https://dandiarchive.s3.amazonaws.com/dandisets/000143/draft/dandiset.yaml?versionId=4NBxK6wfm9zAeubUmXhO0xWJ1rpnjXmJ'
+Log files location: ./logs/duct_
+Wall Clock Time: 10.065 sec
+Memory Peak Usage (RSS): 575.8 MB
+Memory Average Usage (RSS): 197.0 MB
+Virtual Memory Peak Usage (VSZ): 4.9 GB
+Virtual Memory Average Usage (VSZ): 2.4 GB
+Memory Peak Percentage: 3.20%
+Memory Average Percentage: 0.98%
+CPU Peak Usage: 398.40%
+Average CPU Usage: 102.23%
+
