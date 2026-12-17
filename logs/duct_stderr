@@ -1,0 +1,45 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-17 13:35:34,746 [    INFO] Validating 24 files
+2026-12-17 13:35:35,046 [    INFO] [1/24] sub-02/ses-20210827/sub-02_ses-20210827_sample-3013_conf.png: OK
+2026-12-17 13:35:35,129 [    INFO] [2/24] sub-02/ses-20210723/sub-02_ses-20210723_sample-2888_conf.png: OK
+2026-12-17 13:35:35,210 [    INFO] [3/24] sub-02/ses-20210723/sub-02_ses-20210723_sample-2896_conf.png: OK
+2026-12-17 13:35:35,291 [    INFO] [4/24] sub-02/ses-20210723/sub-02_ses-20210723_sample-2894_conf.png: OK
+2026-12-17 13:35:35,372 [    INFO] [5/24] sub-02/ses-20210723/sub-02_ses-20210723_sample-2878_conf.png: OK
+2026-12-17 13:35:35,458 [    INFO] [6/24] sub-02/ses-20210723/sub-02_ses-20210723_sample-2900_conf.png: OK
+2026-12-17 13:35:35,550 [    INFO] [7/24] sub-02/ses-20210723/sub-02_ses-20210723_sample-2895_conf.png: OK
+2026-12-17 13:35:35,647 [    INFO] [8/24] sub-02/ses-20210723/sub-02_ses-20210723_sample-2897_conf.png: OK
+2026-12-17 13:35:35,735 [    INFO] [9/24] sub-02/ses-20210723/sub-02_ses-20210723_sample-2901_conf.png: OK
+2026-12-17 13:35:35,827 [    INFO] [10/24] sub-02/ses-20210813/sub-02_ses-20210813_sample-2946_conf.png: OK
+2026-12-17 13:35:35,919 [    INFO] [11/24] sub-02/ses-20210813/sub-02_ses-20210813_sample-2947_conf.png: OK
+2026-12-17 13:35:36,011 [    INFO] [12/24] sub-02/ses-20210813/sub-02_ses-20210813_sample-2945_conf.png: OK
+2026-12-17 13:35:36,092 [    INFO] [13/24] sub-02/ses-20210813/sub-02_ses-20210813_sample-2952_conf.png: OK
+2026-12-17 13:35:36,184 [    INFO] [14/24] sub-01/ses-20210204/microscopy/sub-01_ses-20210204_sample-1862_conf.png: OK
+2026-12-17 13:35:36,275 [    INFO] [15/24] sub-01/ses-20210204/microscopy/sub-01_ses-20210204_sample-1838_conf.png: OK
+2026-12-17 13:35:36,359 [    INFO] [16/24] sub-01/ses-20210204/microscopy/sub-01_ses-20210204_sample-1841_conf.png: OK
+2026-12-17 13:35:36,447 [    INFO] [17/24] sub-01/ses-20210204/microscopy/sub-01_ses-20210204_sample-1861_conf.png: OK
+2026-12-17 13:35:36,527 [    INFO] [18/24] sub-01/ses-20210204/microscopy/sub-01_ses-20210204_sample-1829_conf.png: OK
+2026-12-17 13:35:36,613 [    INFO] [19/24] sub-01/ses-20210204/microscopy/sub-01_ses-20210204_sample-1853_conf.png: OK
+2026-12-17 13:35:36,698 [    INFO] [20/24] sub-01/ses-20210204/microscopy/sub-01_ses-20210204_sample-1821_conf.png: OK
+2026-12-17 13:35:36,782 [    INFO] [21/24] sub-01/ses-20201209/microscopy/sub-01_ses-20201209_sample-1611_conf.png: OK
+2026-12-17 13:35:36,862 [    INFO] [22/24] sub-01/ses-20201209/microscopy/sub-01_ses-20201209_sample-1624_conf.png: OK
+2026-12-17 13:35:36,940 [    INFO] [23/24] sub-01/ses-20201209/microscopy/sub-01_ses-20201209_sample-1631_conf.png: OK
+2026-12-17 13:35:37,018 [    INFO] [24/24] sub-01/ses-20201209/microscopy/sub-01_ses-20201210_sample-1648_conf.png: OK
+2026-12-17 13:35:37,019 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 24
+By severity:
+  INFO: 24
+By validator:
+  dandi: 24
+By standard:
+  DANDI-LAYOUT: 24
+2026-12-17 13:35:37,020 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.17-13.35.32Z-4062.log
+2026-12-17 13:35:37,933 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.17-13.35.37Z-5296.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
